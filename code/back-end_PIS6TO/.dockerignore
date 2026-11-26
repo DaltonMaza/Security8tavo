@@ -1,0 +1,17 @@
+.git
+.gitignore
+node_modules
+coverage
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials/
+*.log
+.DS_Store
+.vscode
+.idea
